@@ -1,0 +1,821 @@
+fileFormatVersion: 2
+guid: 1fe3ca46a2cc8d84aabde57756a3ab9e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4334416563359261746
+    second: smallEnemyflippedSpritesheet_0
+  - first:
+      213: 1234510710889567000
+    second: smallEnemyflippedSpritesheet_1
+  - first:
+      213: 8283992876474979417
+    second: smallEnemyflippedSpritesheet_2
+  - first:
+      213: 8634126598788138517
+    second: smallEnemyflippedSpritesheet_3
+  - first:
+      213: 5385642164041570520
+    second: smallEnemyflippedSpritesheet_4
+  - first:
+      213: -2608195626849763366
+    second: smallEnemyflippedSpritesheet_5
+  - first:
+      213: 112998377168541334
+    second: smallEnemyflippedSpritesheet_6
+  - first:
+      213: -7672743473355081558
+    second: smallEnemyflippedSpritesheet_7
+  - first:
+      213: -3557384875381548595
+    second: smallEnemyflippedSpritesheet_8
+  - first:
+      213: -4275237427278378966
+    second: smallEnemyflippedSpritesheet_9
+  - first:
+      213: -2239384938820416169
+    second: smallEnemyflippedSpritesheet_10
+  - first:
+      213: 6642935297214802453
+    second: smallEnemyflippedSpritesheet_11
+  - first:
+      213: 299515949065162422
+    second: smallEnemyflippedSpritesheet_12
+  - first:
+      213: 7920039151224280630
+    second: smallEnemyflippedSpritesheet_13
+  - first:
+      213: -6434365959308262203
+    second: smallEnemyflippedSpritesheet_14
+  - first:
+      213: 8443760380681102600
+    second: smallEnemyflippedSpritesheet_15
+  - first:
+      213: -5763466557779703065
+    second: smallEnemyflippedSpritesheet_16
+  - first:
+      213: 2384626885332942465
+    second: smallEnemyflippedSpritesheet_17
+  - first:
+      213: -7283262438860631635
+    second: smallEnemyflippedSpritesheet_18
+  - first:
+      213: -3229182603753651583
+    second: smallEnemyflippedSpritesheet_19
+  - first:
+      213: -8355528940135707466
+    second: smallEnemyflippedSpritesheet_20
+  - first:
+      213: 5449259611069936441
+    second: smallEnemyflippedSpritesheet_21
+  - first:
+      213: 1872648316841299869
+    second: smallEnemyflippedSpritesheet_22
+  - first:
+      213: -6971668055954825416
+    second: smallEnemyflippedSpritesheet_23
+  - first:
+      213: -4210163047028201197
+    second: smallEnemyflippedSpritesheet_24
+  - first:
+      213: 5861964191006388399
+    second: smallEnemyflippedSpritesheet_25
+  - first:
+      213: -4712429758934432143
+    second: smallEnemyflippedSpritesheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234299f46e0f62c30800000000000000
+      internalID: 4334416563359261746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 720
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813dcf963fcd12110800000000000000
+      internalID: 1234510710889567000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 720
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954582471a7a6f270800000000000000
+      internalID: 8283992876474979417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 720
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516c482656492d770800000000000000
+      internalID: 8634126598788138517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 720
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8501b8305adba40800000000000000
+      internalID: 5385642164041570520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 720
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf74ec65e3ddcbd0800000000000000
+      internalID: -2608195626849763366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6969353ec63719100800000000000000
+      internalID: 112998377168541334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 540
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa839f18670f48590800000000000000
+      internalID: -7672743473355081558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 540
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9198dbd41a1aec0800000000000000
+      internalID: -3557384875381548595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 540
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a280e98063e4ba4c0800000000000000
+      internalID: -4275237427278378966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 540
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dcf3e434b1ce0e0800000000000000
+      internalID: -2239384938820416169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 540
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a64600572703c50800000000000000
+      internalID: 6642935297214802453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bec7943b28182400800000000000000
+      internalID: 299515949065162422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 360
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636d8e755a1a9ed60800000000000000
+      internalID: 7920039151224280630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 360
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c090304a84b6a0800000000000000
+      internalID: -6434365959308262203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 360
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805a30b44534e2570800000000000000
+      internalID: 8443760380681102600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 360
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea82bca3bd0400b0800000000000000
+      internalID: -5763466557779703065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 360
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ebd169485e71120800000000000000
+      internalID: 2384626885332942465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da154c57667acea90800000000000000
+      internalID: -7283262438860631635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 180
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1828464e783af23d0800000000000000
+      internalID: -3229182603753651583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 180
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc07bcc2b23b0c80800000000000000
+      internalID: -8355528940135707466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 180
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933f4beaeb8af9b40800000000000000
+      internalID: 5449259611069936441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 180
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f0f82f8bbfcf910800000000000000
+      internalID: 1872648316841299869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 180
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fdfd037d8af3f90800000000000000
+      internalID: -6971668055954825416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319686fd30f7295c0800000000000000
+      internalID: -4210163047028201197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0fefaaf51e95150800000000000000
+      internalID: 5861964191006388399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallEnemyflippedSpritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176cbbd0a161a9eb0800000000000000
+      internalID: -4712429758934432143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1738e8da0eb716f46a55de9a06e89830
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":200.0,"y":180.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      smallEnemyflippedSpritesheet_0: 4334416563359261746
+      smallEnemyflippedSpritesheet_1: 1234510710889567000
+      smallEnemyflippedSpritesheet_10: -2239384938820416169
+      smallEnemyflippedSpritesheet_11: 6642935297214802453
+      smallEnemyflippedSpritesheet_12: 299515949065162422
+      smallEnemyflippedSpritesheet_13: 7920039151224280630
+      smallEnemyflippedSpritesheet_14: -6434365959308262203
+      smallEnemyflippedSpritesheet_15: 8443760380681102600
+      smallEnemyflippedSpritesheet_16: -5763466557779703065
+      smallEnemyflippedSpritesheet_17: 2384626885332942465
+      smallEnemyflippedSpritesheet_18: -7283262438860631635
+      smallEnemyflippedSpritesheet_19: -3229182603753651583
+      smallEnemyflippedSpritesheet_2: 8283992876474979417
+      smallEnemyflippedSpritesheet_20: -8355528940135707466
+      smallEnemyflippedSpritesheet_21: 5449259611069936441
+      smallEnemyflippedSpritesheet_22: 1872648316841299869
+      smallEnemyflippedSpritesheet_23: -6971668055954825416
+      smallEnemyflippedSpritesheet_24: -4210163047028201197
+      smallEnemyflippedSpritesheet_25: 5861964191006388399
+      smallEnemyflippedSpritesheet_26: -4712429758934432143
+      smallEnemyflippedSpritesheet_3: 8634126598788138517
+      smallEnemyflippedSpritesheet_4: 5385642164041570520
+      smallEnemyflippedSpritesheet_5: -2608195626849763366
+      smallEnemyflippedSpritesheet_6: 112998377168541334
+      smallEnemyflippedSpritesheet_7: -7672743473355081558
+      smallEnemyflippedSpritesheet_8: -3557384875381548595
+      smallEnemyflippedSpritesheet_9: -4275237427278378966
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
