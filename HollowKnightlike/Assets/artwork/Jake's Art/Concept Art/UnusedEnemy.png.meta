@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 4696bd789ac23b1489525ddc8af81130
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8840692586066023925
+    second: UnusedEnemy_0
+  - first:
+      213: 4015979953603116687
+    second: UnusedEnemy_1
+  - first:
+      213: 6035144615098081069
+    second: UnusedEnemy_2
+  - first:
+      213: -3801027642935609478
+    second: UnusedEnemy_3
+  - first:
+      213: -8611310017306603854
+    second: UnusedEnemy_4
+  - first:
+      213: 8573547788286167339
+    second: UnusedEnemy_5
+  - first:
+      213: -4204132007114438839
+    second: UnusedEnemy_6
+  - first:
+      213: 4271520844205453918
+    second: UnusedEnemy_7
+  - first:
+      213: 730152960272200302
+    second: UnusedEnemy_8
+  - first:
+      213: -920307784857205614
+    second: UnusedEnemy_9
+  - first:
+      213: 7563010936259794366
+    second: UnusedEnemy_10
+  - first:
+      213: -6967320620740754583
+    second: UnusedEnemy_11
+  - first:
+      213: 8638480108357948587
+    second: UnusedEnemy_12
+  - first:
+      213: -2192435377528325109
+    second: UnusedEnemy_13
+  - first:
+      213: 1889336856552888472
+    second: UnusedEnemy_14
+  - first:
+      213: 3791044283953160869
+    second: UnusedEnemy_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UnusedEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1079
+        width: 130
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f515e8211370ba70800000000000000
+      internalID: 8840692586066023925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 1078
+        width: 129
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e7a9f7d70abb730800000000000000
+      internalID: 4015979953603116687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_2
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1079
+        width: 135
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f58074d0421c350800000000000000
+      internalID: 6035144615098081069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_3
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1077
+        width: 172
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77f1695f79004bc0800000000000000
+      internalID: -3801027642935609478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_4
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1077
+        width: 172
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be4da7f92b7e7880800000000000000
+      internalID: -8611310017306603854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_5
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1078
+        width: 123
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2902a1f94c5bf670800000000000000
+      internalID: 8573547788286167339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_6
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1077
+        width: 125
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9470817c63ce7a5c0800000000000000
+      internalID: -4204132007114438839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_7
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 914
+        width: 146
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52fa89839d774b30800000000000000
+      internalID: 4271520844205453918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_8
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 914
+        width: 149
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6279b4bf36022a00800000000000000
+      internalID: 730152960272200302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_9
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 912
+        width: 152
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2944f8712f86a33f0800000000000000
+      internalID: -920307784857205614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_10
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 915
+        width: 154
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5d820406635f860800000000000000
+      internalID: 7563010936259794366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_11
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 910
+        width: 154
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9634e745fca1f4f90800000000000000
+      internalID: -6967320620740754583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_12
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 912
+        width: 156
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba414f1d3eb02e770800000000000000
+      internalID: 8638480108357948587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_13
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 900
+        width: 151
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cbc61e3a7e291e0800000000000000
+      internalID: -2192435377528325109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_14
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 718
+        width: 145
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89853e36cd5483a10800000000000000
+      internalID: 1889336856552888472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UnusedEnemy_15
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 720
+        width: 130
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2adc0c0be7c9430800000000000000
+      internalID: 3791044283953160869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UnusedEnemy_0: 8840692586066023925
+      UnusedEnemy_1: 4015979953603116687
+      UnusedEnemy_10: 7563010936259794366
+      UnusedEnemy_11: -6967320620740754583
+      UnusedEnemy_12: 8638480108357948587
+      UnusedEnemy_13: -2192435377528325109
+      UnusedEnemy_14: 1889336856552888472
+      UnusedEnemy_15: 3791044283953160869
+      UnusedEnemy_2: 6035144615098081069
+      UnusedEnemy_3: -3801027642935609478
+      UnusedEnemy_4: -8611310017306603854
+      UnusedEnemy_5: 8573547788286167339
+      UnusedEnemy_6: -4204132007114438839
+      UnusedEnemy_7: 4271520844205453918
+      UnusedEnemy_8: 730152960272200302
+      UnusedEnemy_9: -920307784857205614
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
