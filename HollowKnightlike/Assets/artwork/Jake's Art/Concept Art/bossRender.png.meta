@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 12508cc3a8337ae4a9260fac0bb5a989
+guid: 27a7e86abefed584091cbbccc3032d5e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3524476510772171955
-    second: BossHealthBarFill_0
+      213: 6739560185051278996
+    second: bossRender_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BossHealthBarFill_0
+      name: bossRender_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2700
-        height: 2000
+        width: 7000
+        height: 6704
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d4b6734794b861fc0800000000000000
-      internalID: -3524476510772171955
+      spriteID: 49ee854d74ab78d50800000000000000
+      internalID: 6739560185051278996
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BossHealthBarFill_0: -3524476510772171955
+      bossRender_0: 6739560185051278996
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

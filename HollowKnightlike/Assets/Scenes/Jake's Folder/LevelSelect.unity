@@ -686,7 +686,7 @@ MonoBehaviour:
   LevelToLoad: tutoriallvl
   LevelToLoad1: level1
   LevelToLoad2: Level_2
-  LevelToLoad3: 
+  LevelToLoad3: level3
   LevelToLoad4: 
 --- !u!114 &844892009
 MonoBehaviour:
