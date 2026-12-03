@@ -14219,6 +14219,14 @@ PrefabInstance:
       value: groundenemy (2)
       objectReference: {fileID: 0}
     - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1904276655}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: enemy_enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
       propertyPath: grounded_enemy
       value: 0
       objectReference: {fileID: 0}
@@ -28463,6 +28471,14 @@ PrefabInstance:
       value: groundenemy (1)
       objectReference: {fileID: 0}
     - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1904276655}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: enemy_enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
       propertyPath: grounded_enemy
       value: 0
       objectReference: {fileID: 0}
@@ -36702,6 +36718,14 @@ PrefabInstance:
       value: groundenemy (3)
       objectReference: {fileID: 0}
     - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1904276655}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: enemy_enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
       propertyPath: grounded_enemy
       value: 0
       objectReference: {fileID: 0}
@@ -42482,6 +42506,14 @@ PrefabInstance:
     - target: {fileID: 8463381076678050314, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
       propertyPath: m_Name
       value: groundenemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1904276655}
+    - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
+      propertyPath: enemy_enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8772372855999672758, guid: 268f97bafe2190d4abc41f2cbbd56126, type: 3}
       propertyPath: grounded_enemy
