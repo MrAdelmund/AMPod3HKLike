@@ -53,6 +53,12 @@ public class Player_health : MonoBehaviour
             float tempHP = health;
             float tempMaxHP = max_health;
             healthBar.fillAmount = tempHP / tempMaxHP;
+            if (health <= 0)
+            { 
+                
+                SceneManager.LoadScene(SceneManager.GetActiveScene().name); 
+            
+            }
         }
     }
 }

@@ -693,8 +693,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0.000011444, y: -66}
-  m_SizeDelta: {x: 270.4282, y: 50}
+  m_AnchoredPosition: {x: 0.000027657, y: -74.2}
+  m_SizeDelta: {x: 182.4924, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &858007047
 MonoBehaviour:
@@ -716,7 +716,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Placeholder Title
+  m_text: gay ninja jumps on buildings
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 539d17cbb564f5d48bb64a5ec7165421, type: 2}
   m_sharedMaterial: {fileID: 1738484968271741303, guid: 539d17cbb564f5d48bb64a5ec7165421, type: 2}
