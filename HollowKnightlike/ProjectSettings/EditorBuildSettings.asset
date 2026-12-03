@@ -20,6 +20,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/levels/Level_2.unity
     guid: ee8f61eb95c3b8b4f8b470a60ce9e7e8
+  - enabled: 1
+    path: Assets/Scenes/levels/level3.unity
+    guid: 041a0a79f3889cb4ab736a12df8bd1ed
   - enabled: 0
     path: Assets/Scenes/Jake's Folder/Lose.unity
     guid: dc038ce252741914c81b24924150389e
